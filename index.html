@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="麦秸荟 MAIJIEHUI — 用麦秸纤维制成的环保随行咖啡杯，来自河北柏乡的麦田。" />
+  <title>麦秸荟 MAIJIEHUI — 把麦田握在手里</title>
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:site_name"   content="麦秸荟 MAIJIEHUI" />
+  <meta property="og:title"       content="麦秸荟 MAIJIEHUI — 把麦田握在手里" />
+  <meta property="og:description" content="用麦秸纤维制成的环保随行咖啡杯。替代塑料的，是麦田的温度。" />
+  <meta property="og:image"       content="/images/hero-wheat-field.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"   content="麦秸荟麦田封面图" />
+  <meta property="og:url"         content="https://maijiehui.com/" />
+  <meta property="og:locale"      content="zh_CN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="麦秸荟 MAIJIEHUI — 把麦田握在手里" />
+  <meta name="twitter:description" content="用麦秸纤维制成的环保随行咖啡杯。替代塑料的，是麦田的温度。" />
+  <meta name="twitter:image"       content="/images/hero-wheat-field.png" />
+  <meta name="twitter:image:alt"   content="麦秸荟麦田封面图" />
+
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Fonts: Noto Serif SC · Fraunces (EN italic) · Noto Sans SC · Cormorant (numerals) -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Noto+Sans+SC:wght@300;400&family=Noto+Serif+SC:wght@300;400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.svg" />
+
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+
+<body>
+
+  <!-- =============================================
+       SPLASH — §0 全屏开屏，麦田背景
+       ============================================= -->
+  <section id="splash" class="section-splash" aria-label="开屏">
+    <div class="splash-overlay" aria-hidden="true"></div>
+
+    <div class="splash-content">
+      <a href="#hero" class="splash-title-link" aria-label="进入品牌页">
+        <h1 class="splash-title" data-i18n-key="splash_title">麦秸荟</h1>
+      </a>
+      <p class="splash-sub" data-i18n-key="splash_sub">替代塑料的，是麦田的温度。</p>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="splash-scroll-cue" aria-hidden="true">
+      <span class="scroll-cue-line"></span>
+    </div>
+  </section>
+
+  <!-- =============================================
+       NAV — 吸顶导航
+       ============================================= -->
+  <header id="nav" class="site-nav" role="banner">
+    <div class="nav-inner">
+
+      <!-- Left: Logo -->
+      <a href="#splash" class="nav-logo" aria-label="麦秸荟首页">
+        <span class="nav-logo__zh">麦秸荟</span>
+        <span class="nav-logo__en">MAIJIEHUI</span>
+        <span class="nav-logo__est" aria-hidden="true">· EST. 2022</span>
+      </a>
+
+      <!-- Center: Nav links (desktop) -->
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#product" class="nav-link" data-i18n-key="nav_product">产品</a>
+        <a href="#origin"  class="nav-link" data-i18n-key="nav_origin">起源</a>
+        <a href="#craft"   class="nav-link" data-i18n-key="nav_craft">工艺</a>
+        <a href="#colors"  class="nav-link" data-i18n-key="nav_colors">色彩</a>
+        <a href="#closing" class="nav-link" data-i18n-key="nav_story">故事</a>
+      </nav>
+
+      <!-- Right: Language + Cart -->
+      <div class="nav-actions">
+        <button class="nav-lang" id="lang-toggle" aria-label="切换语言">
+          <span class="lang-cn is-active">CN</span>
+          <span class="lang-sep" aria-hidden="true"> · </span>
+          <span class="lang-en">EN</span>
+        </button>
+        <a href="#" class="nav-cart" aria-label="购物袋">
+          <span data-i18n-key="nav_cart">购物袋</span>
+          <span class="nav-cart__count">/ 0</span>
+        </a>
+        <!-- Mobile hamburger -->
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="打开菜单" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile menu drawer -->
+    <div class="nav-mobile-drawer" id="nav-mobile-drawer" aria-hidden="true">
+      <nav aria-label="移动端导航">
+        <a href="#product" class="nav-mobile-link" data-i18n-key="nav_product">产品</a>
+        <a href="#origin"  class="nav-mobile-link" data-i18n-key="nav_origin">起源</a>
+        <a href="#craft"   class="nav-mobile-link" data-i18n-key="nav_craft">工艺</a>
+        <a href="#colors"  class="nav-mobile-link" data-i18n-key="nav_colors">色彩</a>
+        <a href="#closing" class="nav-mobile-link" data-i18n-key="nav_story">故事</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =============================================
+       HERO — §1 首屏，左文字右产品图 + 底部参数
+       ============================================= -->
+  <section id="hero" class="section-hero reveal-section" aria-label="品牌首屏">
+    <div class="section-inner hero-inner">
+
+      <!-- Left: text -->
+      <div class="hero-left">
+        <p class="hero-eyebrow" data-i18n-key="hero_eyebrow">替代塑料的，是麦田的温度</p>
+
+        <h2 class="hero-title" data-i18n-key="hero_title">麦秸荟</h2>
+
+        <p class="hero-tagline-en" aria-hidden="true">
+          FROM THE FIELD,<br>TO YOUR HAND.
+        </p>
+
+        <blockquote class="hero-body">
+          <p data-i18n-key="hero_body_1">一只杯子，从一片麦田开始。</p>
+          <p data-i18n-key="hero_body_2">收割之后，麦秸不再焚烧，</p>
+          <p data-i18n-key="hero_body_3">而是回到温润的、可被握住的形态。</p>
+        </blockquote>
+      </div>
+
+      <!-- Right: product image -->
+      <div class="hero-right">
+        <div class="hero-image-meta">
+          <span class="hero-image-label" data-i18n-key="hero_edition">NO. 01 · THE EARTH EDITION</span>
+          <span class="hero-image-origin" data-i18n-key="hero_origin_label">河北 · 柏乡</span>
+        </div>
+        <div class="hero-image-wrap">
+          <img
+            src="images/hero-cups.png"
+            alt="麦秸荟大地系列随行咖啡杯，五色"
+            class="hero-image"
+            loading="eager"
+            width="1536"
+            height="1024"
+          />
+        </div>
+      </div>
+
+    </div><!-- /.hero-inner -->
+
+    <!-- Bottom stats bar -->
+    <div class="hero-stats">
+      <div class="section-inner hero-stats-inner">
+
+        <dl class="stat-item">
+          <dt class="stat-label" data-i18n-key="stat_material_label">MATERIAL</dt>
+          <dd class="stat-value-zh" data-i18n-key="stat_material_zh">原生麦秸纤维</dd>
+          <dd class="stat-value-en" data-i18n-key="stat_material_en">Food-grade PP</dd>
+        </dl>
+
+        <dl class="stat-item">
+          <dt class="stat-label" data-i18n-key="stat_origin_label">ORIGIN</dt>
+          <dd class="stat-value-zh" data-i18n-key="stat_origin_zh">河北柏乡</dd>
+          <dd class="stat-value-en" data-i18n-key="stat_origin_en">Boxiang, Hebei</dd>
+        </dl>
+
+        <dl class="stat-item">
+          <dt class="stat-label" data-i18n-key="stat_tolerance_label">TOLERANCE</dt>
+          <dd class="stat-value-zh" data-i18n-key="stat_tolerance_zh">−20°C → 120°C</dd>
+          <dd class="stat-value-en" data-i18n-key="stat_tolerance_en">Range</dd>
+        </dl>
+
+        <dl class="stat-item">
+          <dt class="stat-label" data-i18n-key="stat_series_label">SERIES</dt>
+          <dd class="stat-value-zh" data-i18n-key="stat_series_zh">大地 · 五色</dd>
+          <dd class="stat-value-en" data-i18n-key="stat_series_en">Five Tones</dd>
+        </dl>
+
+      </div>
+    </div><!-- /.hero-stats -->
+
+  </section>
+
+  <!-- =============================================
+       PRODUCT — §2 产品详情
+       ============================================= -->
+  <section id="product" class="section-product reveal-section" aria-label="产品详情">
+
+    <!-- Chapter header -->
+    <div class="section-inner product-chapter-header">
+      <span class="chapter-numeral product-numeral" aria-hidden="true">壹</span>
+      <h2 class="product-chapter-title" data-i18n-key="product_chapter_zh">大地系列 · 随行咖啡杯</h2>
+      <span class="product-chapter-en" data-i18n-key="product_chapter_en">Chapter One — The Earth Tumbler</span>
+    </div>
+    <div class="section-inner product-chapter-rule-wrap">
+      <div class="product-chapter-rule"></div>
+    </div>
+
+    <div class="section-inner product-inner">
+
+      <!-- Left: product image -->
+      <div class="product-image-col">
+        <img
+          id="product-main-img"
+          src="images/product-main.png"
+          alt="麦秸荟大地随行杯"
+          class="product-main-img"
+          loading="lazy"
+          width="1122"
+          height="1402"
+        />
+      </div>
+
+      <!-- Right: product details -->
+      <div class="product-detail-col">
+
+        <!-- Title -->
+        <h2 class="product-title" data-i18n-key="product_title">大地 · 随行</h2>
+        <p class="product-subtitle" data-i18n-key="product_subtitle">The Earth Tumbler — 350ml / Five Tones</p>
+
+        <hr class="product-rule" />
+
+        <!-- Specs grid -->
+        <dl class="product-specs">
+          <div class="spec-row">
+            <div class="spec-cell">
+              <dt class="spec-label"><span data-i18n-key="spec_volume_zh">容量</span> <span class="spec-label-en">VOLUME</span></dt>
+              <dd class="spec-value">350ml</dd>
+            </div>
+            <div class="spec-cell">
+              <dt class="spec-label"><span data-i18n-key="spec_weight_zh">重量</span> <span class="spec-label-en">WEIGHT</span></dt>
+              <dd class="spec-value">148g</dd>
+            </div>
+          </div>
+          <div class="spec-row">
+            <div class="spec-cell">
+              <dt class="spec-label"><span data-i18n-key="spec_material_zh">材质</span> <span class="spec-label-en">MATERIAL</span></dt>
+              <dd class="spec-value" data-i18n-key="spec_material_val">麦秸 + PP</dd>
+            </div>
+            <div class="spec-cell">
+              <dt class="spec-label"><span data-i18n-key="spec_temp_zh">耐温</span> <span class="spec-label-en">TOLERANCE</span></dt>
+              <dd class="spec-value">−20 · 120 °C</dd>
+            </div>
+          </div>
+          <div class="spec-row">
+            <div class="spec-cell">
+              <dt class="spec-label"><span data-i18n-key="spec_origin_zh">产地</span> <span class="spec-label-en">ORIGIN</span></dt>
+              <dd class="spec-value" data-i18n-key="spec_origin_val">河北 · 柏乡</dd>
+            </div>
+            <div class="spec-cell">
+              <dt class="spec-label"><span data-i18n-key="spec_cert_zh">认证</span> <span class="spec-label-en">CERTIFIED</span></dt>
+              <dd class="spec-value">FDA · LFGB</dd>
+            </div>
+          </div>
+        </dl>
+
+        <hr class="product-rule" />
+
+        <!-- Color swatches -->
+        <div class="product-swatches">
+          <div class="swatch-header">
+            <span class="swatch-title" data-i18n-key="swatch_title">大地五色</span>
+            <span class="swatch-title-en">Five Tones of Earth</span>
+            <span class="swatch-selected-label">
+              <span data-i18n-key="swatch_selected">已选</span>
+              <span class="swatch-divider"> / </span>
+              <span id="swatch-label" data-i18n-key="swatch_default_name">麦白</span>
+            </span>
+          </div>
+          <div class="swatch-list" role="radiogroup" aria-label="选择颜色">
+            <button
+              class="swatch-btn is-active"
+              data-img="images/color-cup-cream.png"
+              data-name="麦白"
+              data-name-en="Cream"
+              style="--swatch-color: #E8DCC8"
+              aria-label="麦白"
+              aria-checked="true"
+              role="radio"
+            ></button>
+            <button
+              class="swatch-btn"
+              data-img="images/color-cup-clay.png"
+              data-name="陶土"
+              data-name-en="Clay"
+              style="--swatch-color: #B8907A"
+              aria-label="陶土"
+              aria-checked="false"
+              role="radio"
+            ></button>
+            <button
+              class="swatch-btn"
+              data-img="images/color-cup-sage.png"
+              data-name="苔绿"
+              data-name-en="Sage"
+              style="--swatch-color: #4F5728"
+              aria-label="苔绿"
+              aria-checked="false"
+              role="radio"
+            ></button>
+            <button
+              class="swatch-btn"
+              data-img="images/color-cup-rose.png"
+              data-name="樱粉"
+              data-name-en="Rose"
+              style="--swatch-color: #D4A89E"
+              aria-label="樱粉"
+              aria-checked="false"
+              role="radio"
+            ></button>
+            <button
+              class="swatch-btn"
+              data-img="images/color-cup-sand.png"
+              data-name="沙茶"
+              data-name-en="Sand"
+              style="--swatch-color: #C9A876"
+              aria-label="沙茶"
+              aria-checked="false"
+              role="radio"
+            ></button>
+          </div>
+        </div>
+
+        <!-- Price -->
+        <div class="product-price">
+          <span class="price-currency">¥</span>
+          <span class="price-amount">89</span>
+          <span class="price-decimal">.00</span>
+          <span class="price-note" data-i18n-key="price_note">/ 含杯盖与防烫套</span>
+        </div>
+
+        <!-- CTA -->
+        <a href="#" class="product-cta" data-i18n-key="product_cta">
+          立即探索 <span class="cta-en">EXPLORE NOW</span>
+        </a>
+
+      </div><!-- /.product-detail-col -->
+    </div><!-- /.product-inner -->
+  </section>
+
+  <!-- =============================================
+       ORIGIN — §3 起源故事（深苔绿底）
+       ============================================= -->
+  <section id="origin" class="section-origin reveal-section" aria-label="品牌起源">
+
+    <!-- Chapter header -->
+    <div class="section-inner origin-header">
+      <span class="chapter-numeral" aria-hidden="true">貳</span>
+      <h2 class="origin-chapter-title" data-i18n-key="origin_chapter_zh">河北柏乡 · 一片被忽略的麦田</h2>
+      <span class="origin-chapter-en" data-i18n-key="origin_chapter_en">Chapter Two — Where the Story Begins</span>
+    </div>
+    <div class="origin-rule"></div>
+
+    <!-- Main body: left headline / right copy -->
+    <div class="section-inner origin-body">
+
+      <div class="origin-left">
+        <h3 class="origin-headline">
+          <span data-i18n-key="origin_h_1">收割之后，</span><br>
+          <span data-i18n-key="origin_h_2">麦秸去了</span><br>
+          <span class="origin-highlight" data-i18n-key="origin_h_3">哪里？</span>
+        </h3>
+        <p class="origin-en-sub" aria-hidden="true">AFTER THE HARVEST,<br>WHERE DO THE STRAWS GO?</p>
+      </div>
+
+      <div class="origin-right">
+        <p class="origin-copy" data-i18n-key="origin_copy_1">每年六月，柏乡平原一片金黄。小麦收成之后，麦秸杆——这种朴素的副产物——通常的命运是被焚烧、被堆置、被风带走。</p>
+        <p class="origin-copy" data-i18n-key="origin_copy_2">麦秸荟的工作，是把它们重新带回到生活里。从田间收回、清洗、研磨、与食品级 PP 高温压制——保留麦秸天然的颗粒感与浅金色泽，让一只杯子，承载起一片麦田的温度。</p>
+      </div>
+
+    </div><!-- /.origin-body -->
+
+    <!-- Stats row -->
+    <div class="origin-stats">
+      <div class="section-inner origin-stats-inner">
+
+        <div class="origin-stat">
+          <div class="origin-stat-number">
+            <span class="stat-num" data-i18n-key="ostat_1_num">4</span>
+            <span class="stat-unit" data-i18n-key="ostat_1_unit">年</span>
+          </div>
+          <span class="stat-tag" data-i18n-key="ostat_1_tag">SINCE 2022</span>
+          <p class="stat-desc" data-i18n-key="ostat_1_desc">从一片柏乡麦田，到一千座城市的杯沿。</p>
+        </div>
+
+        <div class="origin-stat">
+          <div class="origin-stat-number">
+            <span class="stat-num" data-i18n-key="ostat_2_num">120</span>
+            <span class="stat-unit" data-i18n-key="ostat_2_unit">万吨</span>
+          </div>
+          <span class="stat-tag" data-i18n-key="ostat_2_tag">WHEAT STRAW / YEAR</span>
+          <p class="stat-desc" data-i18n-key="ostat_2_desc">华北平原每年的麦秸产量，多数本将焚烧。</p>
+        </div>
+
+        <div class="origin-stat">
+          <div class="origin-stat-number">
+            <span class="stat-num" data-i18n-key="ostat_3_num">0</span>
+            <span class="stat-unit" data-i18n-key="ostat_3_unit">克</span>
+          </div>
+          <span class="stat-tag" data-i18n-key="ostat_3_tag">VIRGIN PLASTIC</span>
+          <p class="stat-desc" data-i18n-key="ostat_3_desc">不使用任何一次性塑料原料，仅以麦秸 + 食品级 PP。</p>
+        </div>
+
+        <div class="origin-stat">
+          <div class="origin-stat-number">
+            <span class="stat-num" data-i18n-key="ostat_4_num">5</span>
+            <span class="stat-unit" data-i18n-key="ostat_4_unit">种</span>
+          </div>
+          <span class="stat-tag" data-i18n-key="ostat_4_tag">EARTH TONES</span>
+          <p class="stat-desc" data-i18n-key="ostat_4_desc">五种来自土地、谷物与花瓣的颜色，不靠染色。</p>
+        </div>
+
+      </div>
+    </div><!-- /.origin-stats -->
+
+  </section>
+
+  <!-- =============================================
+       CRAFT — §4 四道工序
+       ============================================= -->
+  <section id="craft" class="section-craft reveal-section" aria-label="制作工艺">
+    <div class="section-inner craft-inner">
+
+      <!-- Chapter header -->
+      <div class="craft-header">
+        <span class="craft-numeral" aria-hidden="true">叄</span>
+        <h2 class="craft-title">
+          <span data-i18n-key="craft_title_pre">一只杯子的</span><span class="craft-title-highlight" data-i18n-key="craft_title_hi">九道工序</span>
+        </h2>
+        <p class="craft-title-en" data-i18n-key="craft_title_en">Nine Steps · From Field to Hand</p>
+      </div>
+
+      <!-- 4 cards -->
+      <div class="craft-cards">
+
+        <!-- 01 收 -->
+        <article class="craft-card">
+          <span class="card-index" aria-hidden="true">— 01 / <em>收</em></span>
+          <div class="card-icon-area" aria-hidden="true">
+            <!-- 01 麦穗 wheat sprig -->
+            <svg class="card-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <!-- central stem -->
+              <line x1="24" y1="43" x2="24" y2="8"/>
+              <!-- top grain head -->
+              <path d="M24 8 C21 8 19 10 19 12.5 C19 15 21 16.5 24 16.5 C27 16.5 29 15 29 12.5 C29 10 27 8 24 8Z"/>
+              <!-- upper left spikelet -->
+              <path d="M24 20 C22 18.5 18.5 19.5 17.5 22 C16.5 24.5 18.5 26 21 25.5 L24 25"/>
+              <!-- upper right spikelet -->
+              <path d="M24 20 C26 18.5 29.5 19.5 30.5 22 C31.5 24.5 29.5 26 27 25.5 L24 25"/>
+              <!-- lower left spikelet -->
+              <path d="M24 28 C22 26.5 18.5 27.5 17.5 30 C16.5 32.5 18.5 34 21 33.5 L24 33"/>
+              <!-- lower right spikelet -->
+              <path d="M24 28 C26 26.5 29.5 27.5 30.5 30 C31.5 32.5 29.5 34 27 33.5 L24 33"/>
+              <!-- base leaf -->
+              <path d="M24 38 C20.5 37 16 39 14.5 43"/>
+            </svg>
+          </div>
+          <h3 class="card-title" data-i18n-key="craft_01_title">麦秸采收</h3>
+          <p class="card-sub"><em data-i18n-key="craft_01_sub">Harvest · 仲夏</em></p>
+          <p class="card-desc" data-i18n-key="craft_01_desc">每年 6 月小麦收成后，于柏乡周边 80 公里内手工采集干净麦秸杆。</p>
+          <div class="card-stat">
+            <span class="card-stat-num">80</span>
+            <span class="card-stat-unit" data-i18n-key="craft_01_unit">km · 半径</span>
+          </div>
+        </article>
+
+        <!-- 02 洁 -->
+        <article class="craft-card">
+          <span class="card-index" aria-hidden="true">— 02 / <em>洁</em></span>
+          <div class="card-icon-area" aria-hidden="true">
+            <!-- 02 水滴 single clean drop -->
+            <svg class="card-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M24 6 C24 6 11 21 11 30 C11 37.2 17 43 24 43 C31 43 37 37.2 37 30 C37 21 24 6 24 6Z"/>
+            </svg>
+          </div>
+          <h3 class="card-title" data-i18n-key="craft_02_title">清洗除尘</h3>
+          <p class="card-sub"><em data-i18n-key="craft_02_sub">Cleansing · 三道水</em></p>
+          <p class="card-desc" data-i18n-key="craft_02_desc">三道清水冲洗，去除田间尘土与杂质，仅保留麦秸纤维本身。</p>
+          <div class="card-stat">
+            <span class="card-stat-num">3</span>
+            <span class="card-stat-unit" data-i18n-key="craft_02_unit">× 清水循环</span>
+          </div>
+        </article>
+
+        <!-- 03 研 -->
+        <article class="craft-card">
+          <span class="card-index" aria-hidden="true">— 03 / <em>研</em></span>
+          <div class="card-icon-area" aria-hidden="true">
+            <!-- 03 磨盘 millstone — disk + center hole + 4 curved radial grooves -->
+            <svg class="card-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <!-- outer stone disk -->
+              <circle cx="24" cy="24" r="17"/>
+              <!-- center hole -->
+              <circle cx="24" cy="24" r="4"/>
+              <!-- 4 curved grooves from inner edge curving outward (suggesting rotation) -->
+              <path d="M24 20 C25 16.5 28.5 13.5 32 12"/>
+              <path d="M28 24 C31.5 23 35 24.5 37.5 27.5"/>
+              <path d="M24 28 C25 31.5 24 35.5 21.5 38"/>
+              <path d="M20 24 C16.5 25 13 24 10.5 21"/>
+            </svg>
+          </div>
+          <h3 class="card-title" data-i18n-key="craft_03_title">纤维研磨</h3>
+          <p class="card-sub"><em data-i18n-key="craft_03_sub">Milling · 微米级</em></p>
+          <p class="card-desc" data-i18n-key="craft_03_desc">研磨至 80 微米的纤维粉末，保留天然色泽与轻微颗粒感。</p>
+          <div class="card-stat">
+            <span class="card-stat-num">80</span>
+            <span class="card-stat-unit" data-i18n-key="craft_03_unit">μm · 粉末</span>
+          </div>
+        </article>
+
+        <!-- 04 塑 -->
+        <article class="craft-card">
+          <span class="card-index" aria-hidden="true">— 04 / <em>塑</em></span>
+          <div class="card-icon-area" aria-hidden="true">
+            <!-- 04 火焰 tall upright flame -->
+            <svg class="card-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <!-- outer flame: tall narrow, pointed top, round base -->
+              <path d="M24 44 C15 44 9 37 9 30 C9 23 14 17 16 10 C18 15 20 18 22 20 C22 16 23 11 25 7 C27 12 30 17 31 20 C33 16 34 13 33 10 C37 16 39 23 39 30 C39 37 33 44 24 44Z"/>
+              <!-- inner core: low-opacity fill -->
+              <path d="M24 40 C19 40 15 35.5 15 31 C15 26.5 18 23 20 19 C21 22 22 25 24 27 C26 25 27 22 28 19 C30 23 33 26.5 33 31 C33 35.5 29 40 24 40Z" fill="currentColor" opacity="0.18" stroke="none"/>
+            </svg>
+          </div>
+          <h3 class="card-title" data-i18n-key="craft_04_title">高温压制</h3>
+          <p class="card-sub"><em data-i18n-key="craft_04_sub">Forming · 一体成型</em></p>
+          <p class="card-desc" data-i18n-key="craft_04_desc">180℃ 高温下与食品级 PP 一次压制成型，无胶合、无后续涂层。</p>
+          <div class="card-stat">
+            <span class="card-stat-num">180</span>
+            <span class="card-stat-unit" data-i18n-key="craft_04_unit">℃ · 一次成型</span>
+          </div>
+        </article>
+
+      </div><!-- /.craft-cards -->
+    </div><!-- /.craft-inner -->
+  </section>
+
+  <!-- =============================================
+       COLORS — §5 大地五色
+       ============================================= -->
+  <section id="colors" class="section-colors reveal-section" aria-label="大地五色">
+
+    <!-- Chapter header -->
+    <div class="section-inner colors-header">
+      <span class="chapter-numeral colors-numeral" aria-hidden="true">肆</span>
+      <h2 class="colors-chapter-title" data-i18n-key="colors_chapter_zh">大地五色 · 不靠染色</h2>
+      <span class="colors-chapter-en" data-i18n-key="colors_chapter_en">Chapter Four — Five Tones, Five Stories</span>
+    </div>
+    <div class="colors-rule"></div>
+
+    <!-- Main headline block -->
+    <div class="section-inner colors-headline-wrap">
+      <h3 class="colors-headline">
+        <span data-i18n-key="colors_h_pre">来自土地、花瓣、</span><span class="colors-highlight" data-i18n-key="colors_h_hi">苔藓</span><span>。</span>
+      </h3>
+      <p class="colors-en-sub" aria-hidden="true">FROM THE SOIL, THE PETALS, THE MOSS.</p>
+      <p class="colors-copy" data-i18n-key="colors_copy">五种颜色，不靠合成染料，而是以矿物粉、花瓣粉与天然色素调入麦秸基底。每一只杯，都是一段被压在指尖的、关于土地的颜色记忆。</p>
+    </div>
+
+    <!-- 5-column color grid -->
+    <div class="section-inner colors-grid">
+
+      <div class="color-item">
+        <div class="color-img-wrap">
+          <img src="images/color-cup-cream.png" alt="麦白色随行杯" loading="lazy" width="1122" height="1402" />
+        </div>
+        <div class="color-meta">
+          <span class="color-dot" style="--dot-color: #E8DCC8"></span>
+          <span class="color-name" data-i18n-key="color_cream_name">麦白</span>
+        </div>
+        <p class="color-desc" data-i18n-key="color_cream_desc">麦壳脱去之后，最初的浅金。</p>
+      </div>
+
+      <div class="color-item">
+        <div class="color-img-wrap">
+          <img src="images/color-cup-clay.png" alt="陶土色随行杯" loading="lazy" width="1122" height="1402" />
+        </div>
+        <div class="color-meta">
+          <span class="color-dot" style="--dot-color: #B8907A"></span>
+          <span class="color-name" data-i18n-key="color_clay_name">陶土</span>
+        </div>
+        <p class="color-desc" data-i18n-key="color_clay_desc">河岸边晒干的、温和的黏土。</p>
+      </div>
+
+      <div class="color-item">
+        <div class="color-img-wrap">
+          <img src="images/color-cup-sage.png" alt="苔绿色随行杯" loading="lazy" width="1122" height="1402" />
+        </div>
+        <div class="color-meta">
+          <span class="color-dot" style="--dot-color: #4F5728"></span>
+          <span class="color-name" data-i18n-key="color_sage_name">苔绿</span>
+        </div>
+        <p class="color-desc" data-i18n-key="color_sage_desc">北方山阴处，慢慢长起来的安静。</p>
+      </div>
+
+      <div class="color-item">
+        <div class="color-img-wrap">
+          <img src="images/color-cup-rose.png" alt="樱粉色随行杯" loading="lazy" width="1122" height="1402" />
+        </div>
+        <div class="color-meta">
+          <span class="color-dot" style="--dot-color: #D4A89E"></span>
+          <span class="color-name" data-i18n-key="color_rose_name">樱粉</span>
+        </div>
+        <p class="color-desc" data-i18n-key="color_rose_desc">三月的院子里，一阵很淡的暖。</p>
+      </div>
+
+      <div class="color-item">
+        <div class="color-img-wrap">
+          <img src="images/color-cup-sand.png" alt="沙茶色随行杯" loading="lazy" width="1122" height="1402" />
+        </div>
+        <div class="color-meta">
+          <span class="color-dot" style="--dot-color: #C9A876"></span>
+          <span class="color-name" data-i18n-key="color_sand_name">沙茶</span>
+        </div>
+        <p class="color-desc" data-i18n-key="color_sand_desc">茶汤晾凉后，停在杯沿的薄茧。</p>
+      </div>
+
+    </div><!-- /.colors-grid -->
+
+  </section>
+
+  <!-- =============================================
+       CLOSING — §6 终章 CTA
+       ============================================= -->
+  <section id="closing" class="section-closing reveal-section" aria-label="品牌宣言">
+    <div class="closing-inner">
+
+      <!-- Wheat icon — path-only, matches Craft card icon style -->
+      <div class="closing-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <!-- stem -->
+          <line x1="24" y1="44" x2="24" y2="8"/>
+          <!-- top center grain -->
+          <path d="M24 8 C21 8 19 10 19 12.5 C19 15 21 16.5 24 16.5 C27 16.5 29 15 29 12.5 C29 10 27 8 24 8Z"/>
+          <!-- upper left spikelet -->
+          <path d="M24 20 C22 18.5 18.5 19.5 17.5 22 C16.5 24.5 18.5 26 21 25.5 L24 25"/>
+          <!-- upper right spikelet -->
+          <path d="M24 20 C26 18.5 29.5 19.5 30.5 22 C31.5 24.5 29.5 26 27 25.5 L24 25"/>
+          <!-- lower left spikelet -->
+          <path d="M24 28 C22 26.5 18.5 27.5 17.5 30 C16.5 32.5 18.5 34 21 33.5 L24 33"/>
+          <!-- lower right spikelet -->
+          <path d="M24 28 C26 26.5 29.5 27.5 30.5 30 C31.5 32.5 29.5 34 27 33.5 L24 33"/>
+          <!-- base leaf -->
+          <path d="M24 38 C20.5 37 16 39 14.5 43"/>
+        </svg>
+      </div>
+
+      <!-- Main headline -->
+      <h2 class="closing-headline">
+        <span data-i18n-key="closing_h_pre">把麦田</span><span class="closing-highlight" data-i18n-key="closing_h_hi">握在</span><span data-i18n-key="closing_h_post">手里</span>
+      </h2>
+
+      <!-- Subtitle -->
+      <p class="closing-sub" data-i18n-key="closing_sub">替代塑料的，从来不是另一种工业；而是被重新看见的、来自土地的温度。</p>
+
+      <!-- CTA button -->
+      <a href="#product" class="closing-cta">
+        <span class="closing-cta-zh" data-i18n-key="closing_cta_zh">立 即 探 索</span>
+        <span class="closing-cta-arrow" aria-hidden="true">——›</span>
+        <span class="closing-cta-en" data-i18n-key="closing_cta_en">EXPLORE NOW</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p class="footer-copy">
+      © 2022–2026 麦秸荟 MAIJIEHUI · <span data-i18n-key="footer_rights">保留所有权利</span>
+    </p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
